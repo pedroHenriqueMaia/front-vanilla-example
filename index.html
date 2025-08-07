@@ -8,15 +8,20 @@
 <body>
 
   <header>
-    <h1>Bem-vindo ao Meu Site</h1>
-    <p class="subtitulo">Explorando HTML e CSS na prática!</p>
+    <h1 id="titulo">Bem-vindo ao Meu Site</h1>
+    <p class="subtitulo">Explorando HTML, CSS e agora JavaScript!</p>
   </header>
 
   <main>
     <section class="card">
-      <img src="" alt="Gatinho fofo">
+      <!-- <img src="" alt="Gatinho fofo"> -->
       <h2>Esse é um gato</h2>
       <p>Gatos são animais adoráveis, curiosos e muito populares na internet!</p>
+    </section>
+
+    <section class="botoes">
+      <button onclick="trocarTitulo()">Trocar Título</button>
+      <button onfocus="mudarCor()">Mudar Cor de Fundo</button>
     </section>
   </main>
 
@@ -24,5 +29,6 @@
     <p id="rodape">Feito com ❤️ na aula de Front-end</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
